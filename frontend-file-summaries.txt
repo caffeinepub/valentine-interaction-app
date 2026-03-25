@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component managing three-stage flow (question, proposal, success) with state transitions between screens.",
+  "frontend/src/components/QuestionScreen.tsx": "First screen asking \"Alina, would you like to go out on a Biryani Date with me? 🍛💞\" with interactive \"No\" button that moves randomly, showing transition message \"I knew you'd say Yes 💞\" before moving to proposal screen.",
+  "frontend/src/components/SuccessScreen.tsx": "Final celebration screen displaying success message and dancing couple GIF with smooth fade-in animation.",
+  "frontend/src/components/Confetti.tsx": "Animated confetti component with biryani-themed colors (saffron, gold, white, green) creating 50 falling confetti pieces.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright and attribution with a heart icon linking to caffeine.ai.",
+  "frontend/src/index.css": "Global styles with warm biryani-themed OKLCH color system (saffron/gold tones) for both light and dark modes, plus confetti animation keyframes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with amber color palette for the biryani theme.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are needed for this frontend-only interactive app.",
+  "frontend/src/components/ProposalScreen.tsx": "Second screen with marriage proposal question \"Alina, would you like to marry me? 💍❤️\", featuring same interactive \"No\" button behavior and confetti animation on \"Yes\" click."
+}
